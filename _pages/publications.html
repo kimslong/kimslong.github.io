@@ -12,7 +12,12 @@ author_profile: true
 {% include base_path %}
 
 <div class="sj-pub-list">
-{% for post in site.publications reversed %}
+{% assign publications = site.publications | reverse %}
+{% assign mt_hoi = publications | where: "permalink", "/publication/mt-hoi" %}
+{% assign other_publications = publications | where_exp: "post", "post.permalink != '/publication/mt-hoi'" %}
+{% assign top_two = other_publications | slice: 0, 2 %}
+{% assign ordered_publications = top_two | concat: mt_hoi | concat: other_publications | uniq %}
+{% for post in ordered_publications %}
   <article class="sj-paper">
     {% if post.header.teaser %}
       <a class="sj-paper__image" href="{{ post.paperurl | default: post.codeurl | default: post.url }}"><img src="{{ post.header.teaser | prepend: '/images/' | prepend: base_path }}" alt="{{ post.title }} teaser"></a>
@@ -25,6 +30,7 @@ author_profile: true
       <div class="sj-links">
         {% if post.paperurl %}<a href="{{ post.paperurl }}">Paper</a>{% endif %}
         {% if post.officialurl %}<a href="{{ post.officialurl }}">Official</a>{% endif %}
+        {% if post.repositoryurl %}<a href="{{ post.repositoryurl }}">GitHub</a>{% endif %}
         {% if post.codeurl %}<a href="{{ post.codeurl }}">Code</a>{% endif %}
         {% if post.posterurl %}<a href="{{ post.posterurl }}">Poster</a>{% endif %}
       </div>

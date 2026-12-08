@@ -37,7 +37,7 @@ redirect_from:
     <li>
       <time datetime="2026-12">2026.12</time>
       <div>
-        <span>🎉 We released our technical report on <a href="{{ mt_hoi.officialurl }}"><strong>MT-HOI</strong></a>, an egocentric motion–tactile benchmark for hand–object interaction.</span>
+        <span>🎉 We released <a href="{{ mt_hoi.officialurl }}"><strong>MT-HOI</strong></a>, a technical report on egocentric motion–tactile data.</span>
         <div class="sj-shield-row">
           <img src="{{ '/images/se7fw-x7o1t.png' | relative_url }}" alt="Meituan logo" />
           <a href="{{ mt_hoi.paperurl }}"><img src="https://img.shields.io/badge/TECHNICAL_REPORT-2ea44f?style=flat" alt="Technical Report" /></a>
@@ -113,26 +113,6 @@ redirect_from:
   <table class="sj-paper-table">
     <tr>
       <td class="sj-paper-table__media">
-        <img src="{{ mt_hoi.header.teaser | prepend: '/images/' | relative_url }}" alt="MT-HOI benchmark poster" />
-      </td>
-      <td class="sj-paper-table__content">
-        <img class="sj-paper-table__venue-logo" src="{{ '/images/se7fw-x7o1t.png' | relative_url }}" alt="Meituan logo" />
-        <div class="sj-shield-row sj-shield-row--center">
-          <img src="https://img.shields.io/badge/TECHNICAL_REPORT-2ea44f?style=flat" alt="Technical Report" />
-        </div>
-        <h3>{{ mt_hoi.title }}</h3>
-        <p class="sj-paper-table__authors">Authors: {{ mt_hoi.authors }}</p>
-        <div class="sj-shield-row sj-shield-row--center">
-          <a href="{{ mt_hoi.paperurl }}"><img src="https://img.shields.io/badge/arXiv-2612.07365-b31b1b?style=flat&logo=arxiv&logoColor=white" alt="arXiv: 2612.07365" /></a>
-          <a href="{{ mt_hoi.officialurl }}"><img src="https://img.shields.io/badge/Project_Page-blue?style=flat" alt="Project page" /></a>
-        </div>
-      </td>
-    </tr>
-  </table>
-
-  <table class="sj-paper-table">
-    <tr>
-      <td class="sj-paper-table__media">
         <img src="{{ '/images/consdreamer_poster.png' | relative_url }}" alt="ConsDreamer: Advancing Multi-View Consistency for Zero-Shot Text-to-3D Generation" />
       </td>
       <td class="sj-paper-table__content">
@@ -172,6 +152,27 @@ redirect_from:
           <a href="https://arxiv.org/pdf/2512.07345"><img src="https://img.shields.io/badge/arXiv-2512.07345-b31b1b?style=flat&logo=arxiv&logoColor=white" alt="arXiv: 2512.07345" /></a>
           <a href="https://ojs.aaai.org/index.php/AAAI/article/view/37470"><img src="https://img.shields.io/badge/AAAI_Official-10.1609%2Faaai.v40i7.37470-blue?style=flat" alt="AAAI Official" /></a>
           <a href="https://github.com/kimslong/AAAI26-TDAttn"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat&logo=github&logoColor=white" alt="Code" /></a>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <table class="sj-paper-table">
+    <tr>
+      <td class="sj-paper-table__media">
+        <img src="{{ mt_hoi.header.teaser | prepend: '/images/' | relative_url }}" alt="MT-HOI benchmark poster" />
+      </td>
+      <td class="sj-paper-table__content">
+        <img class="sj-paper-table__venue-logo" src="{{ '/images/se7fw-x7o1t.png' | relative_url }}" alt="Meituan logo" />
+        <div class="sj-shield-row sj-shield-row--center">
+          <img src="https://img.shields.io/badge/TECHNICAL_REPORT-2ea44f?style=flat" alt="Technical Report" />
+        </div>
+        <h3>{{ mt_hoi.title }}</h3>
+        <p class="sj-paper-table__authors">Authors: {{ mt_hoi.authors }}</p>
+        <div class="sj-shield-row sj-shield-row--center">
+          <a href="{{ mt_hoi.paperurl }}"><img src="https://img.shields.io/badge/arXiv-2612.07365-b31b1b?style=flat&logo=arxiv&logoColor=white" alt="arXiv: 2612.07365" /></a>
+          <a href="{{ mt_hoi.officialurl }}"><img src="https://img.shields.io/badge/Project_Page-blue?style=flat" alt="Project page" /></a>
+          <a href="{{ mt_hoi.repositoryurl }}"><img src="https://img.shields.io/badge/Repo-GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub repository" /></a>
         </div>
       </td>
     </tr>
