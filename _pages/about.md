@@ -28,11 +28,22 @@ redirect_from:
 
 </section>
 
+{% assign mt_hoi = site.publications | where: "permalink", "/publication/mt-hoi" | first %}
 <section class="sj-section" id="news">
   <div class="sj-section__heading">
     <h2>🔥 News</h2>
   </div>
   <ul class="sj-news-list">
+    <li>
+      <time datetime="2026-12">2026.12</time>
+      <div>
+        <span>🎉 We released our technical report on <a href="{{ mt_hoi.officialurl }}"><strong>MT-HOI</strong></a>, an egocentric motion–tactile benchmark for hand–object interaction.</span>
+        <div class="sj-shield-row">
+          <img src="{{ '/images/se7fw-x7o1t.png' | relative_url }}" alt="Meituan logo" />
+          <a href="{{ mt_hoi.paperurl }}"><img src="https://img.shields.io/badge/TECHNICAL_REPORT-2ea44f?style=flat" alt="Technical Report" /></a>
+        </div>
+      </div>
+    </li>
     <li>
       <time>2026.09</time>
       <div>💼 Algorithm Intern at <strong>Meituan</strong> (Beijing HQ) <img class="sj-inline-logo-lenovo" src="{{ '/images/se7fw-x7o1t.png' | relative_url }}" alt="Meituan logo" /></div>
@@ -98,6 +109,26 @@ redirect_from:
   <div class="sj-section__heading">
     <h2>📝 Publications</h2>
   </div>
+
+  <table class="sj-paper-table">
+    <tr>
+      <td class="sj-paper-table__media">
+        <img src="{{ mt_hoi.header.teaser | prepend: '/images/' | relative_url }}" alt="MT-HOI benchmark poster" />
+      </td>
+      <td class="sj-paper-table__content">
+        <img class="sj-paper-table__venue-logo" src="{{ '/images/se7fw-x7o1t.png' | relative_url }}" alt="Meituan logo" />
+        <div class="sj-shield-row sj-shield-row--center">
+          <img src="https://img.shields.io/badge/TECHNICAL_REPORT-2ea44f?style=flat" alt="Technical Report" />
+        </div>
+        <h3>{{ mt_hoi.title }}</h3>
+        <p class="sj-paper-table__authors">Authors: {{ mt_hoi.authors }}</p>
+        <div class="sj-shield-row sj-shield-row--center">
+          <a href="{{ mt_hoi.paperurl }}"><img src="https://img.shields.io/badge/arXiv-2612.07365-b31b1b?style=flat&logo=arxiv&logoColor=white" alt="arXiv: 2612.07365" /></a>
+          <a href="{{ mt_hoi.officialurl }}"><img src="https://img.shields.io/badge/Project_Page-blue?style=flat" alt="Project page" /></a>
+        </div>
+      </td>
+    </tr>
+  </table>
 
   <table class="sj-paper-table">
     <tr>
@@ -273,8 +304,12 @@ redirect_from:
   </div>
   <div class="sj-people-grid">
     <div><span>Ph.D. Advisor</span><a href="https://sites.google.com/site/firmamentqj/">Jie Qin</a><small>NUAA</small></div>
+    {% comment %}
     <div><span>Master's Advisor</span><a href="https://github.com/GAInuist">Yuan Zhou</a><small>NUIST</small></div>
+    {% endcomment %}
     <div><span>Close Collaborator</span><a href="https://haoranduan.com/">Haoran Duan</a><small>Tsinghua University</small></div>
+    {% comment %}
     <div class="sj-people-grid__labmates"><span>Labmates</span><p><a href="https://robin-hlt.github.io/">Litao Hua</a>, <a href="https://github.com/huangHH73">Wentao Huang</a>, Lei Xiang, Yifan Zhu, Zhixuan Deng</p></div>
+    {% endcomment %}
   </div>
 </section>

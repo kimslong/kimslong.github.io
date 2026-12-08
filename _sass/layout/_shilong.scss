@@ -1144,9 +1144,13 @@ video.sj-hero-gallery__asset {
   }
 
   .sj-interest-grid,
-  .sj-people-grid,
   .sj-hobby-grid {
     grid-template-columns: 1fr;
+  }
+
+  .sj-people-grid > div {
+    padding: 0.65rem;
+    overflow-wrap: anywhere;
   }
 
   .sj-hobby-line {
